@@ -1,7 +1,8 @@
 Step 1：Install Xinput
 
-cd LCD-show
-sudo dpkg -i -B xinput-calibrator_0.7.5-1_armhf.deb
+`cd LCD-show
+sudo dpkg -i -B xinput-calibrator_0.7.5-1_armhf.deb`
+
 
 Step 2:Execute touch calibration commands
 
