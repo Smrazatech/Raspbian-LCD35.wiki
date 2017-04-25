@@ -2,6 +2,7 @@ Step 1：Install Xinput
 
 cd LCD-show
 sudo dpkg -i -B xinput-calibrator_0.7.5-1_armhf.deb
+
 Step 2:Execute touch calibration commands
 
 DISPLAY=:0.0 xinput_calibrator
@@ -14,6 +15,7 @@ Then the screen will pop up to touch the calibration interface, you should click
 Step 3:Modify and Save the calibration of Touch parameter
 
 sudo nano /etc/X11/xorg.conf.d/99-calibration.conf
+
 As follow:
 
 ![](https://github.com/SmrazaKeen/Photo/raw/master/LCD-show/Calibrate/03.jpg)
