@@ -2,13 +2,19 @@ This tutorial tests with "2016-09-23-Raspbian-Jessie-with-PIXEL" version, if you
 ###Step 1: Install the necessary files
 
 sudo apt-get update
+
 sudo apt-get install libfakekey-dev libpng-dev libxft-dev autoconf libtool -y
+
 ###Step 2: Install the virtual keyboard “matchbox-keyboard”
 
 git clone https://github.com/SmrazaKeen/matchbox-keyboard.git
+
 cd matchbox-keyboard
+
 chmod +x autogen.sh
+
 sudo ./autogen.sh
+
 Note: "./autogen.sh" execution time needs about a few minutes,It will shows as picrtured after correct implementation. If not similiar as pictured after implementation, you need check if there are error tips
 ![](https://github.com/SmrazaKeen/Photo/raw/master/LCD-show/Keyboard/01.png)
 
@@ -16,16 +22,20 @@ Note: "./autogen.sh" execution time needs about a few minutes,It will shows as p
 Then execute:
 
 sudo make
+
 sudo make install
+
 ###Step 3 : Shared library for installing virtual keyboard
 
 sudo apt-get install libmatchbox1 -y
+
 As follow: 
 ![](https://github.com/SmrazaKeen/Photo/raw/master/LCD-show/Keyboard/02.png)
 
 ###Step 4: Create a virtual keyboard to start the script
 
 sudo nano /usr/bin/toggle-matchbox-keyboard.sh
+
 Paste the below text and press ctr+x and Y, save and exit
 
 #!/bin/bash
