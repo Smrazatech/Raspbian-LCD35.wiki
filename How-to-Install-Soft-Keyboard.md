@@ -75,6 +75,7 @@ X-MB-INPUT-MECHANSIM=True
 ###Step 6: Create icons On the taskbar (note that this steps must use "Pi" user rights, if with administrator privileges, you will not find this file)
 
 nano ~/.config/lxpanel/LXDE-pi/panels/panel
+
 ###Step 7: Find similiar command with the following (different raspberry version may have different default content)
 
 Plugin {
