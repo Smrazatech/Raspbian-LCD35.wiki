@@ -1,4 +1,5 @@
 This tutorial tests with "2016-09-23-Raspbian-Jessie-with-PIXEL" version, if you want to use wheezy or an earlier version of the image, there are differences in the fifth and sixth step file path, you can have a reference of virtual-keyboard on office installation tutorials
+
 ###Step 1: Install the necessary files
 
 sudo apt-get update
