@@ -78,24 +78,43 @@ nano ~/.config/lxpanel/LXDE-pi/panels/panel
 ###Step 7: Find similiar command with the following (different raspberry version may have different default content)
 
 Plugin {
+
   type=launchbar
+
   Config {
+
     Button {
+
       id=/usr/share/applications/lxde-x-www-browser.desktop
+
     }
+
     Button {
+
       id=/usr/share/raspi-ui-overrides/applications/pcmanfm.desktop
+
     }
+
     Button {
+
       id=/usr/share/raspi-ui-overrides/applications/lxterminal.desktop
+
     }
+
     Button {
+
       id=/usr/share/applications/wolfram-mathematica.desktop
+
     }
+
     Button {
+
       id=/usr/share/applications/wolfram-language.desktop
+
     }
+
   }
+
 }
 
 Add the following code to add an icon item
