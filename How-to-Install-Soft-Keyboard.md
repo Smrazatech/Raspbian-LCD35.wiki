@@ -39,16 +39,25 @@ sudo nano /usr/bin/toggle-matchbox-keyboard.sh
 Paste the below text and press ctr+x and Y, save and exit
 
 #!/bin/bash
+
 #This script toggle the virtual keyboard
+
 PID=`pidof matchbox-keyboard`
+
 if [ ! -e $PID ]; then
+
 killall matchbox-keyboard
+
 else
+
 matchbox-keyboard -s 50 extended&
+
 fi
+
 Add executable permissions for the above script
 
 sudo chmod +x /usr/bin/toggle-matchbox-keyboard.sh
+
 ###Step 5: Add the script to the start menu
 
 sudo nano /usr/local/share/applications/toggle-matchbox-keyboard.desktop
@@ -62,6 +71,7 @@ Type=Application
 Icon=matchbox-keyboard.png
 Categories=Panel;Utility;MB
 X-MB-INPUT-MECHANSIM=True
+
 ###Step 6: Create icons On the taskbar (note that this steps must use "Pi" user rights, if with administrator privileges, you will not find this file)
 
 nano ~/.config/lxpanel/LXDE-pi/panels/panel
@@ -87,17 +97,20 @@ Plugin {
     }
   }
 }
+
 Add the following code to add an icon item
 
 Button {
     id=/usr/local/share/applications/toggle-matchbox-keyboard.desktop
     }
+
 The following picture are the effect after Modification 
 ![](https://github.com/SmrazaKeen/Photo/raw/master/LCD-show/Keyboard/020.png)
 
 ###Step 8: Execute the following command and restart after modification,if successfully, you can see a virtual keyboard Icon on the taskbar of screen.
 
 sudo reboot
+
 P.S.Change the size of the virtual keyboard by logining in SSH
 
 DISPLAY=:0.0 matchbox-keyboard -s 50 extended
