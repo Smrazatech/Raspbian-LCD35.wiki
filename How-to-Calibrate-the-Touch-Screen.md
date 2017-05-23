@@ -22,3 +22,9 @@ Step 3:Modify and Save the calibration of Touch parameter
 As follow:
 
 ![](https://github.com/SmrazaKeen/Photo/raw/master/LCD-show/Calibrate/03.jpg)
+
+If the touch screen is not accurate or the reverse is displayed after running the screen calibration procedure, run the following command and then restart, and run the screen calibration program :
+`cd LCD-show`
+`sudo dpkg -i -B xserver-xorg-input-evdev_1%3a2.10.3-1_armhf.deb`
+`sudo cp -rf /usr/share/X11/xorg.conf.d/10-evdev.conf /usr/share/X11/xorg.conf.d/45-evdev.conf`
+`sudo reboot`
